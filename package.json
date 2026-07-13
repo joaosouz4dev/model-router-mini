@@ -1,0 +1,20 @@
+{
+  "name": "model-router-mini",
+  "version": "1.0.0",
+  "description": "Roteador de modelos minimo: casa cada tarefa com o modelo mais barato que ainda resolve, com fallback validado para um modelo mais forte.",
+  "type": "module",
+  "main": "src/router.js",
+  "scripts": {
+    "start": "node src/demo.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "llm",
+    "model-routing",
+    "cost-optimization",
+    "fallback",
+    "anthropic"
+  ],
+  "author": "Joao Victor Souza",
+  "license": "MIT"
+}
